@@ -1,0 +1,13 @@
+package de.hugoutils.mixin;
+
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.world.inventory.Slot;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+@Mixin(AbstractContainerScreen.class)
+public interface ContainerScreenAccessor {
+    @Accessor("hoveredSlot") Slot hugo$hoveredSlot();
+    @Accessor("leftPos") int hugo$leftPos();
+    @Accessor("topPos") int hugo$topPos();
+}

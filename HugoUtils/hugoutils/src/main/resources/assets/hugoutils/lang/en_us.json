@@ -1,0 +1,12 @@
+{
+  "key.category.hugoutils.main": "HugoUtils",
+  "key.hugoutils.menu": "Menü öffnen",
+  "key.hugoutils.stock": "Stock Market",
+  "key.hugoutils.receipts": "Quittungen",
+  "key.hugoutils.shopping": "Einkaufsliste",
+  "key.hugoutils.chests": "Kisten-Index",
+  "key.hugoutils.quick": "Quick Actions",
+  "key.hugoutils.farm_toggle": "Farm: Start/Pause",
+  "key.hugoutils.farm_reset": "Farm: Reset",
+  "key.hugoutils.slot_lock": "Slot sperren"
+}
